@@ -1,0 +1,13 @@
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\bin\Debug\SistemaDeEstoque.exe.config
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\bin\Debug\SistemaDeEstoque.exe
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\bin\Debug\SistemaDeEstoque.pdb
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.csproj.AssemblyReference.cache
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.Form1.resources
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.Properties.Resources.resources
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.csproj.GenerateResource.cache
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.csproj.CoreCompileInputs.cache
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.exe
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.pdb
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.FormCadastro.resources
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.FormTelaPrincipal.resources
+C:\Users\bruno\source\repos\SistemaDeEstoque\SistemaDeEstoque\obj\Debug\SistemaDeEstoque.FormProdutos.resources
